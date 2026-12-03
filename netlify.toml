@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# Serve the invitation page at the site root (there is no index.html)
+[[redirects]]
+  from = "/"
+  to = "/Asha_Rakesh_Wedding_Preview.html"
+  status = 200
